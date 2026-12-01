@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orbit — Dashboard</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/gridstack@10/dist/gridstack.min.css">
+<link rel="stylesheet" href="css/orbit.css">
+</head>
+<body>
+<header id="orbit-header">
+  <div class="header-left">
+    <h1 class="logo">🛸 <span>Orbit</span></h1>
+    <span class="tagline">Overly-engineered Random dashboard for Barely In-control Things</span>
+  </div>
+  <div class="header-right">
+    <button id="btn-add-widget" class="orbit-btn" title="Add Widget">
+      <span class="icon">+</span> Add Widget
+    </button>
+    <button id="btn-lock" class="orbit-btn" title="Lock/Unlock Layout">
+      <span id="lock-icon">🔓</span>
+    </button>
+    <div class="theme-selector">
+      <button id="btn-theme" class="orbit-btn" title="Change Theme">
+        <span class="icon">🎨</span>
+      </button>
+      <div id="theme-dropdown" class="dropdown hidden">
+        <!-- Populated by theme-manager.js -->
+      </div>
+    </div>
+    <button id="btn-reset" class="orbit-btn" title="Reset Layout">↺</button>
+  </div>
+</header>
+
+<main id="orbit-grid" class="grid-stack"></main>
+
+<!-- Widget Picker Modal -->
+<div id="widget-picker" class="modal hidden">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>Add Widget</h2>
+      <button class="modal-close" onclick="Orbit.ui.closeWidgetPicker()">&times;</button>
+    </div>
+    <div id="widget-catalog" class="widget-catalog">
+      <!-- Populated by widget-manager.js -->
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gridstack@10/dist/gridstack-all.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/theme-manager.js"></script>
+<script src="js/widget-manager.js"></script>
+<script src="js/orbit.js"></script>
+
+<!-- Built-in Widgets -->
+<script src="widgets/clock/widget.js"></script>
+<script src="widgets/weather/widget.js"></script>
+<script src="widgets/stocks/widget.js"></script>
+</body>
+</html>

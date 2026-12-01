@@ -1,0 +1,23 @@
+{
+  "name": "Example Custom Theme",
+  "swatch": "#1a1b2e",
+  "vars": {
+    "--bg-primary": "#1a1b2e",
+    "--bg-secondary": "#222340",
+    "--bg-tertiary": "#2d2e4a",
+    "--bg-card": "#222340",
+    "--bg-card-hover": "#282950",
+    "--border-primary": "#3a3b5e",
+    "--border-subtle": "#2d2e4a",
+    "--text-primary": "#e8e8ff",
+    "--text-secondary": "#a0a0cc",
+    "--text-muted": "#606088",
+    "--accent": "#7c6ff7",
+    "--accent-hover": "#9b8fff",
+    "--accent-muted": "rgba(124,111,247,0.15)",
+    "--success": "#4ade80",
+    "--warning": "#fbbf24",
+    "--danger": "#f87171",
+    "--shadow": "rgba(0,0,0,0.4)"
+  }
+}

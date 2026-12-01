@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Orbit Theme",
+  "description": "Color theme configuration for Orbit dashboard",
+  "type": "object",
+  "required": ["name", "swatch", "vars"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Display name shown in the theme picker"
+    },
+    "swatch": {
+      "type": "string",
+      "description": "CSS color value for the preview swatch in the theme picker"
+    },
+    "vars": {
+      "type": "object",
+      "description": "CSS custom property overrides",
+      "required": [
+        "--bg-primary", "--bg-secondary", "--bg-tertiary",
+        "--bg-card", "--bg-card-hover",
+        "--border-primary", "--border-subtle",
+        "--text-primary", "--text-secondary", "--text-muted",
+        "--accent", "--accent-hover", "--accent-muted",
+        "--success", "--warning", "--danger", "--shadow"
+      ],
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}

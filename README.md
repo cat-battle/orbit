@@ -20,6 +20,9 @@ A modular, themeable command center dashboard with a plugin widget system. Built
 ### Nord
 ![Nord Theme](docs/images/theme-nord.png)
 
+### Command
+![Command Theme](docs/images/theme-command.png)
+
 ## Features
 
 - **🧩 Plugin Widgets** — Drop in a JS file, register it, done. No core changes needed.

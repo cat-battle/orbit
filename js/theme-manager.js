@@ -173,6 +173,30 @@ const ThemeManager = {
       }
     });
 
+    this.register('command', {
+      name: 'Command',
+      swatch: '#0a0e12',
+      vars: {
+        '--bg-primary': '#0a0e12',
+        '--bg-secondary': '#0f1419',
+        '--bg-tertiary': '#151c24',
+        '--bg-card': '#0f1419',
+        '--bg-card-hover': '#111920',
+        '--border-primary': '#1a2832',
+        '--border-subtle': '#1e2d3a',
+        '--text-primary': '#e0e8f0',
+        '--text-secondary': '#7a8a9a',
+        '--text-muted': '#3a4a5a',
+        '--accent': '#00d4ff',
+        '--accent-hover': '#33ddff',
+        '--accent-muted': 'rgba(0,212,255,0.13)',
+        '--success': '#00e676',
+        '--warning': '#ffb300',
+        '--danger': '#ff3d57',
+        '--shadow': 'rgba(0,0,0,0.5)'
+      }
+    });
+
     // Load custom themes from themes/ directory
     await this.loadCustomThemes();
 

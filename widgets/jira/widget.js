@@ -191,6 +191,17 @@ WidgetManager.register('jira', {
       </style>
     `;
 
+    // Check secrets.json for credentials (takes priority over localStorage)
+    const secretPat = SecretsProvider.get('jira_pat') || SecretsProvider.get('jira_token');
+    const secretUrl = SecretsProvider.get('jira_url') || SecretsProvider.get('jira_base_url');
+    const secretUser = SecretsProvider.get('jira_username') || SecretsProvider.get('jira_email');
+    const secretAuthType = SecretsProvider.get('jira_auth_type');
+
+    if (secretPat) config.authToken = secretPat;
+    if (secretUrl) config.baseUrl = secretUrl;
+    if (secretUser) config.username = secretUser;
+    if (secretAuthType) config.authType = secretAuthType;
+
     this._fetch(container, config, instanceId);
     this._intervals = this._intervals || {};
     this._intervals[instanceId] = setInterval(
@@ -215,7 +226,7 @@ WidgetManager.register('jira', {
             3. Enter username/email<br>
             4. Enter API Token or PAT
           </div>
-          <div class="lock-note">🔒 Credentials are stored locally in your browser</div>
+          <div class="lock-note">💡 Configure via ⚙ settings or provide credentials in secrets.json</div>
         </div>
       `;
       return;

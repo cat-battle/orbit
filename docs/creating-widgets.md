@@ -143,6 +143,24 @@ destroy(container, instanceId) {
 }
 ```
 
+## Secrets & Credentials
+
+If your widget needs API keys or tokens, use the `SecretsProvider` for secure credential loading:
+
+```javascript
+init(container, config, instanceId) {
+    // SecretsProvider (from secrets.json) takes priority over localStorage
+    const apiKey = SecretsProvider.get('my_widget_api_key') || config.apiKey;
+    
+    if (!apiKey) {
+        container.innerHTML = 'Configure your API key in secrets.json or widget settings (⚙)';
+        return;
+    }
+}
+```
+
+See [Secrets Provider](secrets-provider.md) for the full guide on credential management.
+
 ## Fetching Data
 
 For widgets that call external APIs:

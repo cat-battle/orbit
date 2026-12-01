@@ -5,6 +5,7 @@ const Orbit = {
 
   async init() {
     // Initialize subsystems
+    await SecretsProvider.init();
     await ThemeManager.init();
 
     // Initialize grid

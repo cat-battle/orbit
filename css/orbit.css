@@ -60,13 +60,7 @@ body {
 }
 .logo span { background: linear-gradient(135deg, var(--accent), var(--success)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
 
-.tagline {
-  font-size: 0.72em;
-  color: var(--text-muted);
-  font-style: italic;
-  display: none;
-}
-@media (min-width: 900px) { .tagline { display: inline; } }
+
 
 /* Buttons */
 .orbit-btn {

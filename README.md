@@ -6,6 +6,20 @@ A modular, themeable command center dashboard with a plugin widget system. Built
 
 ![Dashboard](https://img.shields.io/badge/status-alpha-blue) ![License](https://img.shields.io/badge/license-MIT-green) ![Dependencies](https://img.shields.io/badge/deps-1%20(gridstack)-brightgreen)
 
+## Screenshots
+
+### Midnight (default)
+![Midnight Theme](docs/images/theme-midnight.png)
+
+### Dracula
+![Dracula Theme](docs/images/theme-dracula.png)
+
+### Cyberpunk
+![Cyberpunk Theme](docs/images/theme-cyberpunk.png)
+
+### Nord
+![Nord Theme](docs/images/theme-nord.png)
+
 ## Features
 
 - **🧩 Plugin Widgets** — Drop in a JS file, register it, done. No core changes needed.
